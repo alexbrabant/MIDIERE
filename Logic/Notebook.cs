@@ -27,7 +27,6 @@ namespace Logic
         }
         public void AddModule(string name)
         {
-            // teste si le module n'existe pas encore
             if (modules.Find((m) => { return m.Name == name; }) == null)
             {
                 Module module = new Module();

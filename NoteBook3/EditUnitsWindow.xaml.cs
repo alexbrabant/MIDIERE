@@ -107,7 +107,7 @@ namespace NoteBook3
                 if (window.ShowDialog() == true)
                 {
                     unit.AddModUnit(m);
-                    notebook.AddModule(m.Name);// Vérifiera si doublon
+                    notebook.AddModule(m.Name);
                     DrawModules();
                     storage.Save(notebook);
                 }
